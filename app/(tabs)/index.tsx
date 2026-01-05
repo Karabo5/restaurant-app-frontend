@@ -1,10 +1,11 @@
-import { View, Text } from 'react-native'
-import React from 'react'
+import React from "react";
+import { AuthProvider } from "../../context/AuthContext";
+import RootNavigator from "../../navigation/RootNavigator";
 
 export default function index() {
   return (
-    <View>
-      <Text>index</Text>
-    </View>
-  )
+    <AuthProvider>
+      <RootNavigator />
+    </AuthProvider>
+  );
 }
